@@ -1,2 +1,6 @@
-# btc-monitor-live
-OKX BTC-USDT-SWAP 模拟盘长期监控面板
+# BTC 模拟盘长期监控
+
+- 页面：GitHub Pages 静态站，长期在线，不依赖每小时过期的会话令牌。
+- 数据：本地 `publish_ntfy.py` 每 15 秒重建并推送紧凑快照到 ntfy 主题，页面每 4 秒拉取一次。
+- 本地目录：`C:\Users\20659\Doubao\chats\2026-12-26\new-chat-120`
+- 交易程序与实盘完全隔离，只展示 OKX 模拟盘数据；实盘保持只读暂停。
